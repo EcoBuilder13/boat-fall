@@ -17,3 +17,5 @@ This mod is a port of a fix from [RandomPatches](https://github.com/TheRandomLab
 - Can you port to another version?
 
     - I will only port to newer versions of the game. All releases have their version limited to all minor releases of the current major version when released.
+
+Minecraft 26.4 requires Fabric Loader 0.20.1 or newer and Java 25.
